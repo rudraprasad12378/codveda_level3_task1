@@ -1,0 +1,21 @@
+.custom-card{
+    width:320px;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    transition:.3s;
+    background:white;
+}
+
+.custom-card:hover{
+    transform:translateY(-8px);
+}
+
+.custom-card h4{
+    margin-bottom:12px;
+}
+
+.custom-card p{
+    color:#666;
+    margin-bottom:20px;
+}
