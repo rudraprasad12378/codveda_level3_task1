@@ -1,0 +1,29 @@
+.avatar-container{
+    text-align:center;
+}
+
+.avatar{
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid #0d6efd;
+}
+
+.sm{
+    width:60px;
+    height:60px;
+}
+
+.md{
+    width:100px;
+    height:100px;
+}
+
+.lg{
+    width:150px;
+    height:150px;
+}
+
+.avatar-container p{
+    margin-top:10px;
+    font-weight:600;
+}

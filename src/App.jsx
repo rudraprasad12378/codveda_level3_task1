@@ -3,6 +3,8 @@ import Card from "./components/Card/Card";
 import Input from "./components/Input/Input";
 import Badge from "./components/Badge/Badge";
 import Alert from "./components/Alert/Alert";
+import Avatar from "./components/Avatar/Avatar";
+import Loader from "./components/Loader/Loader";
 function App() {
   return (
     <div className="container py-5">
@@ -88,7 +90,45 @@ function App() {
   </div>
 
 </section>
-      
+   {/* AVATAR */}
+
+<section className="mb-5">
+
+  <h2>Avatar</h2>
+
+  <div className="d-flex gap-5 mt-3 flex-wrap">
+
+    <Avatar
+      image="https://avatars.githubusercontent.com/u/9919?v=4"
+      name="GitHub"
+      size="sm"
+    />
+
+    <Avatar
+      image="https://avatars.githubusercontent.com/u/9919?v=4"
+      name="GitHub"
+      size="md"
+    />
+
+    <Avatar
+      image="https://avatars.githubusercontent.com/u/9919?v=4"
+      name="GitHub"
+      size="lg"
+    />
+
+  </div>
+
+</section>
+
+{/* LOADER */}
+
+<section className="mb-5">
+
+  <h2>Loader</h2>
+
+  <Loader />
+
+</section>   
 
       {/* CARD */}
 
