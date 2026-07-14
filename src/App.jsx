@@ -2,6 +2,7 @@ import Button from "./components/Button/Button";
 import Card from "./components/Card/Card";
 import Input from "./components/Input/Input";
 import Badge from "./components/Badge/Badge";
+import Alert from "./components/Alert/Alert";
 function App() {
   return (
     <div className="container py-5">
@@ -58,6 +59,36 @@ function App() {
   </div>
 
 </section>
+      {/* ALERTS */}
+      <section className="mb-5">
+        
+        <h2>Alerts</h2>
+         <div className="mt-3">
+
+    <Alert
+      message="Profile updated successfully!"
+      type="success"
+    />
+
+    <Alert
+      message="Please fill all required fields."
+      type="warning"
+    />
+
+    <Alert
+      message="Something went wrong!"
+      type="danger"
+    />
+
+    <Alert
+      message="New update available."
+      type="info"
+    />
+
+  </div>
+
+</section>
+      
 
       {/* CARD */}
 
