@@ -1,6 +1,7 @@
 import Button from "./components/Button/Button";
 import Card from "./components/Card/Card";
 import Input from "./components/Input/Input";
+import Badge from "./components/Badge/Badge";
 function App() {
   return (
     <div className="container py-5">
@@ -34,6 +35,25 @@ function App() {
   <div className="mt-3">
 
     <Input placeholder="Enter your name" />
+
+  </div>
+
+</section>
+            {/* BADGES */}
+
+<section className="mb-5">
+
+  <h2>Badges</h2>
+
+  <div className="mt-3 d-flex gap-3 flex-wrap">
+
+    <Badge text="React" color="primary" />
+
+    <Badge text="Success" color="success" />
+
+    <Badge text="Warning" color="warning" />
+
+    <Badge text="Danger" color="danger" />
 
   </div>
 
