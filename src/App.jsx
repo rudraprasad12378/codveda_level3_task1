@@ -1,6 +1,6 @@
 import Button from "./components/Button/Button";
 import Card from "./components/Card/Card";
-
+import Input from "./components/Input/Input";
 function App() {
   return (
     <div className="container py-5">
@@ -25,6 +25,19 @@ function App() {
         </div>
 
       </section>
+      {/* INPUT */}
+
+<section className="mb-5">
+
+  <h2>Input</h2>
+
+  <div className="mt-3">
+
+    <Input placeholder="Enter your name" />
+
+  </div>
+
+</section>
 
       {/* CARD */}
 
