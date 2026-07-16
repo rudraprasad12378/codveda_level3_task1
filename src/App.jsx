@@ -5,14 +5,19 @@ import Badge from "./components/Badge/Badge";
 import Alert from "./components/Alert/Alert";
 import Avatar from "./components/Avatar/Avatar";
 import Loader from "./components/Loader/Loader";
+import Modal from "./components/Modal/Modal";
+import Navbar from "./components/Navbar/Navbar";
+
 function App() {
   return (
-    <div className="container py-5">
+    <>
+      <Navbar brand="TechNova UI Kit" />
 
-      <h1 className="text-center mb-5">
-        TechNova UI Kit
-      </h1>
+      <div className="container py-5">
 
+        <h1 className="text-center mb-5">
+          TechNova UI Kit
+        </h1>
       {/* BUTTONS */}
       <section className="mb-5">
 
@@ -129,6 +134,24 @@ function App() {
   <Loader />
 
 </section>   
+{/* MODAL */}
+
+<section className="mb-5">
+
+  <h2>Modal</h2>
+
+  <div className="mt-3">
+
+    <Modal
+      title="TechNova UI Kit"
+      body="This is a reusable Bootstrap modal component."
+      buttonText="Open Modal"
+      modalId="techNovaModal"
+    />
+
+  </div>
+
+</section>
 
       {/* CARD */}
 
@@ -148,6 +171,7 @@ function App() {
       </section>
 
     </div>
+    </>
   );
 }
 
