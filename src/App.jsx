@@ -7,6 +7,7 @@ import Avatar from "./components/Avatar/Avatar";
 import Loader from "./components/Loader/Loader";
 import Modal from "./components/Modal/Modal";
 import Navbar from "./components/Navbar/Navbar";
+import Footer from "./components/Footer/Footer";
 
 function App() {
   return (
@@ -171,6 +172,9 @@ function App() {
       </section>
 
     </div>
+    <Footer
+  brand="TechNova UI Kit"
+/>
     </>
   );
 }
