@@ -12,169 +12,179 @@ import Footer from "./components/Footer/Footer";
 function App() {
   return (
     <>
+      {/* Navbar */}
       <Navbar brand="TechNova UI Kit" />
 
       <div className="container py-5">
 
-        <h1 className="text-center mb-5">
-          TechNova UI Kit
-        </h1>
-      {/* BUTTONS */}
-      <section className="mb-5">
+        {/* Hero Section */}
+        <section id="home" className="text-center py-5">
 
-        <h2>Buttons</h2>
+    <h1 className="display-3 fw-bold">
+        TechNova UI Kit
+    </h1>
 
-        <div className="d-flex gap-3 mt-3 flex-wrap">
+    <p className="lead text-muted">
+        A reusable React component library built with React,
+        Bootstrap and modern frontend practices.
+    </p>
 
-          <Button text="Primary" type="primary" size="md" />
-
-          <Button text="Success" type="success" size="md" />
-
-          <Button text="Danger" type="danger" size="md" />
-
-        </div>
-
-      </section>
-      {/* INPUT */}
-
-<section className="mb-5">
-
-  <h2>Input</h2>
-
-  <div className="mt-3">
-
-    <Input placeholder="Enter your name" />
-
-  </div>
-
-</section>
-            {/* BADGES */}
-
-<section className="mb-5">
-
-  <h2>Badges</h2>
-
-  <div className="mt-3 d-flex gap-3 flex-wrap">
-
-    <Badge text="React" color="primary" />
-
-    <Badge text="Success" color="success" />
-
-    <Badge text="Warning" color="warning" />
-
-    <Badge text="Danger" color="danger" />
-
-  </div>
-
-</section>
-      {/* ALERTS */}
-      <section className="mb-5">
-        
-        <h2>Alerts</h2>
-         <div className="mt-3">
-
-    <Alert
-      message="Profile updated successfully!"
-      type="success"
-    />
-
-    <Alert
-      message="Please fill all required fields."
-      type="warning"
-    />
-
-    <Alert
-      message="Something went wrong!"
-      type="danger"
-    />
-
-    <Alert
-      message="New update available."
-      type="info"
-    />
-
-  </div>
-
-</section>
-   {/* AVATAR */}
-
-<section className="mb-5">
-
-  <h2>Avatar</h2>
-
-  <div className="d-flex gap-5 mt-3 flex-wrap">
-
-    <Avatar
-      image="https://avatars.githubusercontent.com/u/9919?v=4"
-      name="GitHub"
-      size="sm"
-    />
-
-    <Avatar
-      image="https://avatars.githubusercontent.com/u/9919?v=4"
-      name="GitHub"
-      size="md"
-    />
-
-    <Avatar
-      image="https://avatars.githubusercontent.com/u/9919?v=4"
-      name="GitHub"
-      size="lg"
-    />
-
-  </div>
+    <a
+        href="#buttons"
+        className="btn btn-primary btn-lg mt-3"
+    >
+        Explore Components
+    </a>
 
 </section>
 
-{/* LOADER */}
+        {/* Buttons */}
+        <section id="buttons" className="mb-5">
+          <hr />
+          <h2 className="fw-bold">Buttons</h2>
+          <p className="text-muted">
+            Reusable button component with multiple variants.
+          </p>
 
-<section className="mb-5">
+          <div className="d-flex gap-3 flex-wrap mt-3">
+            <Button text="Primary" type="primary" />
+            <Button text="Success" type="success" />
+            <Button text="Danger" type="danger" />
+          </div>
+        </section>
 
-  <h2>Loader</h2>
+        {/* Input */}
+        <section id="input" className="mb-5">
+          <hr />
+          <h2 className="fw-bold">Input</h2>
+          <p className="text-muted">
+            Reusable input component.
+          </p>
 
-  <Loader />
+          <Input placeholder="Enter your name" />
+        </section>
 
-</section>   
-{/* MODAL */}
+        {/* Badges */}
+        <section id="badges" className="mb-5">
+          <hr />
+          <h2 className="fw-bold">Badges</h2>
+          <p className="text-muted">
+            Badge component for labels and status.
+          </p>
 
-<section className="mb-5">
+          <div className="d-flex gap-3 flex-wrap mt-3">
+            <Badge text="React" color="primary" />
+            <Badge text="Success" color="success" />
+            <Badge text="Warning" color="warning" />
+            <Badge text="Danger" color="danger" />
+          </div>
+        </section>
 
-  <h2>Modal</h2>
+        {/* Alerts */}
+        <section id="alerts" className="mb-5">
+          <hr />
+          <h2 className="fw-bold">Alerts</h2>
+          <p className="text-muted">
+            Alert messages for notifications.
+          </p>
 
-  <div className="mt-3">
-
-    <Modal
-      title="TechNova UI Kit"
-      body="This is a reusable Bootstrap modal component."
-      buttonText="Open Modal"
-      modalId="techNovaModal"
-    />
-
-  </div>
-
-</section>
-
-      {/* CARD */}
-
-      <section>
-
-        <h2>Cards</h2>
-
-        <div className="mt-3">
-
-          <Card
-            title="React UI"
-            description="Reusable React component."
+          <Alert
+            message="Profile updated successfully!"
+            type="success"
           />
 
-        </div>
+          <Alert
+            message="Please fill all required fields."
+            type="warning"
+          />
 
-      </section>
+          <Alert
+            message="Something went wrong!"
+            type="danger"
+          />
 
-    </div>
-    <Footer
-  brand="TechNova UI Kit"
-/>
+          <Alert
+            message="New update available."
+            type="info"
+          />
+        </section>
+
+        {/* Avatar */}
+        <section id="avatar" className="mb-5">
+          <hr />
+          <h2 className="fw-bold">Avatar</h2>
+          <p className="text-muted">
+            Avatar component with different sizes.
+          </p>
+
+          <div className="d-flex gap-5 flex-wrap mt-3">
+
+            <Avatar
+              image="https://avatars.githubusercontent.com/u/9919?v=4"
+              name="GitHub"
+              size="sm"
+            />
+
+            <Avatar
+              image="https://avatars.githubusercontent.com/u/9919?v=4"
+              name="GitHub"
+              size="md"
+            />
+
+            <Avatar
+              image="https://avatars.githubusercontent.com/u/9919?v=4"
+              name="GitHub"
+              size="lg"
+            />
+
+          </div>
+        </section>
+
+        {/* Loader */}
+        <section id="loader" className="mb-5">
+          <hr />
+          <h2 className="fw-bold">Loader</h2>
+          <p className="text-muted">
+            Animated loading spinner.
+          </p>
+
+          <Loader />
+        </section>
+
+        {/* Modal */}
+        <section id="modal" className="mb-5">
+          <hr />
+          <h2 className="fw-bold">Modal</h2>
+          <p className="text-muted">
+            Bootstrap reusable modal component.
+          </p>
+
+          <Modal
+            title="TechNova UI Kit"
+            body="This is a reusable Bootstrap modal component."
+            buttonText="Open Modal"
+            modalId="techNovaModal"
+          />
+        </section>
+
+        {/* Card */}
+        <section id="cards" className="mb-5">
+          <hr />
+          <h2 className="fw-bold">Cards</h2>
+          <p className="text-muted">
+            Reusable card component.
+          </p>
+
+          <Card
+            title="React UI Kit"
+            description="Reusable React component library built using Bootstrap."
+          />
+        </section>
+
+      </div>
+
+      {/* Footer */}
+      <Footer brand="TechNova UI Kit" />
     </>
   );
 }

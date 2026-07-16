@@ -1,0 +1,23 @@
+body{
+    background:#f4f7fb;
+}
+
+section{
+    margin-bottom:60px;
+}
+
+.card{
+    border:none;
+    border-radius:15px;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #f5f7fb;
+}
+
+section {
+  margin-bottom: 60px;
+}

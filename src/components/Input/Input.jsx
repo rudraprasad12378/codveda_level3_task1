@@ -6,10 +6,11 @@ function Input({
 }) {
   return (
     <input
-      className="custom-input"
-      type={type}
-      placeholder={placeholder}
-    />
+  className="custom-input"
+  type={type}
+  placeholder={placeholder}
+  aria-label={placeholder}
+/>
   );
 }
 

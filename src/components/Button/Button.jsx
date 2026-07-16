@@ -8,11 +8,12 @@ function Button({
 }) {
   return (
     <button
-      className={`custom-btn ${type} ${size}`}
-      onClick={onClick}
-    >
-      {text}
-    </button>
+  className={`custom-btn ${type} ${size}`}
+  onClick={onClick}
+  aria-label={text}
+>
+  {text}
+</button>
   );
 }
 

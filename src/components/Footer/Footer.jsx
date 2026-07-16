@@ -1,14 +1,25 @@
 import "./Footer.css";
 
-function Footer({
-  brand = "TechNova UI Kit",
-  year = new Date().getFullYear(),
-}) {
+function Footer() {
   return (
     <footer className="footer">
+
+      <h5>TechNova UI Kit</h5>
+
       <p>
-        © {year} {brand}. All Rights Reserved.
+        Reusable React Components
       </p>
+
+      <p>
+        Built with React & Bootstrap
+      </p>
+
+      <hr />
+
+      <small>
+        © 2026 Rudraprasad Nayak
+      </small>
+
     </footer>
   );
 }

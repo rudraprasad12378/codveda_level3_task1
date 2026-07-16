@@ -9,12 +9,13 @@ function Modal({
   return (
     <>
       <button
-        className="btn btn-primary"
-        data-bs-toggle="modal"
-        data-bs-target={`#${modalId}`}
-      >
-        {buttonText}
-      </button>
+  className="btn btn-primary"
+  data-bs-toggle="modal"
+  data-bs-target={`#${modalId}`}
+  aria-label={buttonText}
+>
+  {buttonText}
+</button>
 
       <div
         className="modal fade"

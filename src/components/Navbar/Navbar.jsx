@@ -2,7 +2,10 @@ import "./Navbar.css";
 
 function Navbar({ brand = "TechNova" }) {
   return (
-    <nav className="navbar navbar-expand-lg navbar-dark bg-dark rounded">
+    <nav
+  className="navbar navbar-expand-lg navbar-dark bg-dark"
+  aria-label="Main Navigation"
+>
       <div className="container">
 
         <a className="navbar-brand fw-bold" href="#">
