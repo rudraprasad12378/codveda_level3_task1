@@ -1,0 +1,10 @@
+export { default as Button } from "./src/components/Button/Button";
+export { default as Card } from "./src/components/Card/Card";
+export { default as Input } from "./src/components/Input/Input";
+export { default as Badge } from "./src/components/Badge/Badge";
+export { default as Alert } from "./src/components/Alert/Alert";
+export { default as Avatar } from "./src/components/Avatar/Avatar";
+export { default as Loader } from "./src/components/Loader/Loader";
+export { default as Modal } from "./src/components/Modal/Modal";
+export { default as Navbar } from "./src/components/Navbar/Navbar";
+export { default as Footer } from "./src/components/Footer/Footer";

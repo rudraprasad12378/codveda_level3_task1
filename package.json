@@ -1,8 +1,27 @@
 {
-  "name": "technova-ui-kit",
-  "private": true,
-  "version": "0.0.0",
+  "name": "@rudraprasadnayak/technova-ui-kit",
+  "version": "1.0.0",
+  "description": "Reusable React UI Component Library built with React and Bootstrap.",
+  "private": false,
   "type": "module",
+  "main": "./index.js",
+  "module": "./index.js",
+  "files": [
+    "index.js",
+    "src/components",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "react",
+    "ui",
+    "component-library",
+    "bootstrap",
+    "vite",
+    "components"
+  ],
+  "author": "Rudraprasad Nayak",
+  "license": "MIT",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
@@ -10,9 +29,9 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@rudraprasadnayak/technova-ui-kit": "^1.0.0",
     "bootstrap": "^5.3.8",
     "bootstrap-icons": "^1.13.1",
-    "framer-motion": "^12.42.2",
     "react": "^19.2.7",
     "react-dom": "^19.2.7"
   },
