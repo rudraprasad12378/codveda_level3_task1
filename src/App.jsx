@@ -18,24 +18,25 @@ function App() {
       <div className="container py-5">
 
         {/* Hero Section */}
-        <section id="home" className="text-center py-5">
+       <section
+  id="home"
+  className="text-center py-5 mb-5 bg-light rounded shadow-sm"
+>
+  <h1 className="display-3 fw-bold">
+    TechNova UI Kit
+  </h1>
 
-    <h1 className="display-3 fw-bold">
-        TechNova UI Kit
-    </h1>
+  <p className="lead text-muted">
+    Build beautiful React applications using reusable,
+    customizable and accessible UI components.
+  </p>
 
-    <p className="lead text-muted">
-        A reusable React component library built with React,
-        Bootstrap and modern frontend practices.
-    </p>
-
-    <a
-        href="#buttons"
-        className="btn btn-primary btn-lg mt-3"
-    >
-        Explore Components
-    </a>
-
+  <a
+    href="#buttons"
+    className="btn btn-primary btn-lg mt-3"
+  >
+    Explore Components
+  </a>
 </section>
 
         {/* Buttons */}
